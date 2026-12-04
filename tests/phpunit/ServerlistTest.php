@@ -24,7 +24,7 @@ class ServerlistTest extends \PHPUnit\Framework\TestCase {
 		$this->assertEquals( $expected, (string)$serverlist );
 	}
 
-	public function provideConfigs() {
+	public static function provideConfigs() {
 		return [
 			'only-one-server' => [
 				[

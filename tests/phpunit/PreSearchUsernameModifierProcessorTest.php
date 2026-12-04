@@ -34,7 +34,7 @@ class PreSearchUsernameModifierProcessorTest extends TestCase {
 	/**
 	 * @return array
 	 */
-	public function provideTestProcessData() {
+	public static function provideTestProcessData() {
 		return [
 			[
 				[ 'removespaces' ],
