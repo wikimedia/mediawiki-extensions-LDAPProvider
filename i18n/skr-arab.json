@@ -1,0 +1,15 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"ldapprovider-desc": "LDAP وسیلے نال جُڑݨ اتے ایندے تے استفسار چلاوݨ کیتے سانجھا ڈھانچہ ݙیندا ہے",
+	"ldapprovider-config-clientregistry": "حسب ضرورت کلائنٹس دی رجسٹریشن دی اجازت ݙیندا ہے",
+	"ldapprovider-config-domainconfigs": "فی ڈومین ترتیباں محفوظ کریندا ہے",
+	"ldapprovider-domain-config-not-found": "ترتیب فائل '$1' تک رسائی کائنی تھی سڳی!\n\nمہربانی کر تے LDAPProvider ایکسٹینشن کیتے ڈومین ترتیب فائل بݨاوو۔",
+	"ldapprovider-more-than-one": "'$1' کیتے ہک توں ودھ ورتن آلے لبھے",
+	"ldapprovider-config-domainconfigprovider": "ڈومین ترتیب گھنݨ دا طریقہ مقرر کریندا ہے",
+	"ldapprovider-config-defaultdomain": "ݙسیندا ہے جو ورتن آلے کیتے کیہڑا ڈومین چݨݨا ہے، جے ڈیٹا بیس توں کوئی میپنگ دستیاب کائنی",
+	"ldapprovider-domain-config-invalid": "ترتیب فائل '$1' دا نحو غلط ہے!"
+}
